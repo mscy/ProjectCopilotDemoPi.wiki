@@ -2,36 +2,73 @@
 
 Welcome to the **CopilotDemoPi** project wiki — a hardware product designed collaboratively by a human engineer and an AI assistant.
 
-## Today's Progress (April 12, 2026)
+---
 
-### Top Side
+## Daily Progress Log
+
+### April 12, 2026 — PCB Layout (Dual-Side)
+
+#### Top Side
 ![PCB Top](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_top_WIP.jpg)
 
-### Bottom Side
+#### Bottom Side
 ![PCB Bottom](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_bottom_WIP.jpg)
 
 *Dual-side SMT layout — 56/84 components placed (67%)*
 
-**Completed today:**
 - ✅ Dual-side SMT layout in progress
 - ✅ Top: ESP32, USB-C, encoder, IPEX, LEDs, Grove I2C, charger
 - ✅ Bottom: MicroSD, MAX98357A, speaker connector, LCD FPC, battery
 - ✅ SDD (Spec Driven Development) document published
 - ✅ TEMU presentation prepared with Copilot pitch flow
 
-**Yesterday (April 11):**
-- ✅ ERC clean (97 → 7 messages, 3 critical shorts caught)
-- ✅ PCB board outline + M3 mounting holes
-- ✅ 4-layer stackup + design rules configured
-- ✅ Inner layer copper pours (GND + 3.3V)
-- ✅ BOM, hardware-expert subagent, all docs published
-- ✅ GitHub repo live, wiki created, ChihuahuaChac account active
+**Next:** Place remaining 28 components → Route → Copper pour → DRC → Gerber
 
-**Next:**
-- Place remaining 28 components
-- Route all traces (power first, then signals)
-- Top/Bottom copper pour (GND)
-- DRC → Gerber → Order from JLCPCB
+---
+
+### April 11, 2026 — ERC Clean + GitHub Launch
+
+- ✅ ERC debugging: 97 → 7 messages (3 critical shorts caught before manufacturing)
+- ✅ PCB board outline (85×56mm) + M3 mounting holes
+- ✅ 4-layer stackup configured (Top Signal → GND → 3.3V → Bottom Signal)
+- ✅ Design rules set (Default + Power net classes)
+- ✅ Inner layer copper pours (GND + 3.3V)
+- ✅ Component placement started
+- ✅ GitHub repo live: [ProjectCopilotDemoPi](https://github.com/mscy/ProjectCopilotDemoPi)
+- ✅ ChihuahuaChac GitHub account created — AI's first commit! 🐕
+- ✅ BOM published (84 components)
+- ✅ hardware-expert subagent added for Claude Code
+- ✅ Complete wiki created (5 pages)
+- ✅ ERC Fix Log documented
+
+---
+
+### April 10, 2026 — Schematic Complete
+
+- ✅ Full schematic drawn in KiCad (84 components, 36 nets)
+- ✅ 15+ schematic revisions reviewed by AI
+- ✅ GPIO assignments validated against PICO-1 datasheet
+- ✅ GPIO15/16 conflict caught (don't exist on PICO-1)
+- ✅ GPIO19/20 USB conflict caught and fixed
+- ✅ All 36 nets connected (0 single-point connections)
+- ✅ BMI270 IMU added
+- ✅ MicroSD card slot added
+- ✅ 3× PWM demo LEDs added
+- ✅ I2C pull-up resistors added
+- ✅ Hardware Resource Guide generated (17 chapters)
+- ✅ AGENTS.md generated for Codex firmware development
+
+---
+
+### April 9, 2026 — Project Kickoff
+
+- ✅ Project concept defined: smart Bluetooth speaker + environmental monitoring
+- ✅ Chip selected: ESP32-S3-PICO-1-N8R8 (SiP, all-in-one)
+- ✅ Board size: 85×56mm (Raspberry Pi form factor), 4-layer
+- ✅ Feature set finalized: BT audio, LCD, sensors, MicroSD, encoder, USB-C charging
+- ✅ Component selection: MAX98357A, BME690, BMI270, ST7789, BQ24072, TPS63001
+- ✅ AI-assisted architecture research (ESP32 family comparison, MCU architectures)
+- ✅ Project named: **CopilotDemoPi**
 
 ---
 
