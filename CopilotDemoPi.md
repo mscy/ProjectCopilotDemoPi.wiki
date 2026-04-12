@@ -2,6 +2,8 @@
 
 Welcome to the **CopilotDemoPi** project wiki — a hardware product designed collaboratively by a human engineer and an AI assistant.
 
+By Cysoft and Chac
+
 ---
 
 ## Daily Progress Log
