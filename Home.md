@@ -9,10 +9,10 @@ Welcome to the **CopilotDemoPi** project wiki — a hardware product designed co
 ### April 12, 2026 — PCB Layout (Dual-Side)
 
 #### Top Side
-![PCB Top](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_top_WIP.jpg)
+![PCB Top](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_top_Apr12.jpg)
 
 #### Bottom Side
-![PCB Bottom](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_bottom_WIP.jpg)
+![PCB Bottom](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_bottom_Apr12.jpg)
 
 *Dual-side SMT layout — 56/84 components placed (67%)*
 
@@ -27,6 +27,9 @@ Welcome to the **CopilotDemoPi** project wiki — a hardware product designed co
 ---
 
 ### April 11, 2026 — ERC Clean + GitHub Launch
+
+![PCB Apr 11](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_top_Apr11.jpg)
+
 
 - ✅ ERC debugging: 97 → 7 messages (3 critical shorts caught before manufacturing)
 - ✅ PCB board outline (85×56mm) + M3 mounting holes
