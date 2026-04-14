@@ -8,6 +8,27 @@ By Cysoft and Chac
 
 ## Daily Progress Log
 
+### April 14, 2026 — Routing In Progress
+
+#### Top Side
+![PCB Top](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_top_Apr14.jpg)
+
+#### Bottom Side
+![PCB Bottom](https://raw.githubusercontent.com/mscy/ProjectCopilotDemoPi/main/Hardware/CopilotDemoPi_PCB_bottom_Apr14.jpg)
+
+*PCB routing ~50% complete — 466+ traces, multiple vias*
+
+- ✅ Power routing started (5V, PM_VOut, 3.3V, Bat+)
+- ✅ USB-C area routed with GND via stitching
+- ✅ Dual-side routing with layer transitions
+- ✅ USB differential pair discussed (net names updated)
+- ✅ TEMU presentation feedback — successful!
+
+**Next:** Complete remaining ~47 nets → Copper pour → DRC → Gerber
+
+---
+
+
 ### April 13, 2026 — Layout Complete + TEMU Presentation
 
 #### Top Side
