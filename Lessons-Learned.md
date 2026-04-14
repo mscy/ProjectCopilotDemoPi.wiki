@@ -65,3 +65,15 @@ The best results came from treating AI as a **junior engineer who reads fast but
 > Translation: "Dude, do you know how much one board run costs me?"
 
 This became our north star: **Every AI recommendation should be evaluated through the lens of "would this mistake cost a board respin?"**
+
+---
+
+### Post-Publication Addition: The CLK-VSS Short (April 14, 2026)
+
+During PCB routing, the engineer noticed that MicroSD Pin 5 (CLK) and Pin 6 (VSS/GND) appeared to be connected together in the schematic. AI analysis confirmed two parallel wires in that area.
+
+**This is a silent killer:** ERC cannot catch this because both CLK and VSS are passive-type pins — KiCad considers connecting two passive pins legal. The schematic "looks fine" but the SD card would never work.
+
+**Key lesson:** ERC catches pin-type conflicts, not logic errors. A clock signal shorted to ground is logically wrong but electrically "valid" to ERC. Always manually verify pin-by-pin connections for complex connectors (MicroSD, USB-C, FPC) against the datasheet.
+
+> *"ERC 不是万能的 — CLK 接到 GND 这种逻辑错误只有人能抓。"*
