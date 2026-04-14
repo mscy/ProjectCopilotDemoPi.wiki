@@ -148,5 +148,6 @@ By Cysoft and Chac
 - [Project Background](Project-Background) — Why this project exists
 - [Board Features](Board-Features) — What the PCB does
 - [Development Journey](Development-Journey) — How we built it, step by step
+- [Design Process](Design-Process) — ERC, DRC, layout, and routing in detail
 - [Hardware Architecture](Hardware-Architecture) — Technical deep dive
 - [Lessons Learned](Lessons-Learned) — What we learned along the way
