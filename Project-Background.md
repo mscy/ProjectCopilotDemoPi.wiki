@@ -17,7 +17,6 @@ We wanted to demonstrate that AI can be a **thinking partner** in this process. 
 - **Faster research**: Compare 5 charging ICs in minutes, not hours
 - **Error prevention**: Catch pin conflicts and accidental shorts before manufacturing
 - **Documentation**: Generate complete hardware specs from schematic analysis
-- **Knowledge bridging**: An engineer who knows ESP32-C6 can quickly learn ESP32-S3 with AI guidance
 
 ## The Audience
 
