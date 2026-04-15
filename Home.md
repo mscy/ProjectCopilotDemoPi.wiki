@@ -28,7 +28,8 @@ By Cysoft and Chac
 - ✅ Dual-side routing with layer transitions
 
 **✅ Gerber exported → Uploaded to JLCPCB → ORDER PLACED!**
-*Waiting for JLCPCB confirmation...*
+*⚠️ JLCPCB flagged: min trace width/clearance < 0.09mm in some areas*
+*Fix: widen traces near QFN pads → re-export Gerber → resubmit*
 *U1 (BME690), U2 (ESP32-S3-PICO-1-N8R8), U7 (BMI270) sourced separately*
 
 **🎉 From concept to fabrication-ready in 5 days!**
