@@ -26,6 +26,16 @@ By Cysoft and Chac
 - ✅ USB differential pair net names updated
 - ✅ GND via stitching on USB-C shield
 - ✅ Dual-side routing with layer transitions
+- ✅ Final silkscreen added — "CuiYan and Chac @ChihuahuaChac" on back!
+- ✅ Final schematic PDF uploaded to GitHub
+- ✅ BOM exported from KiCad (84 components, 48 line items)
+- ✅ Firmware Development Plan published (3 phases, 14 days)
+- ✅ **Gerber submitted to JLCPCB!**
+- ⚠️ JLCPCB flagged: copper pour clearance < 0.09mm in some areas
+- ⚠️ MicroSD card slot (J4) reversed — insertion faces board center, not edge
+- ✅ [Issue #1](https://github.com/mscy/ProjectCopilotDemoPi/issues/1) filed — fix in progress
+- ✅ U1 (BME690), U2 (ESP32-S3-PICO-1), U7 (BMI270) ordered separately
+- ✅ XChat (Musk's messaging app) launches Apr 17 — available in China App Store!
 
 **✅ Gerber exported → Uploaded to JLCPCB → ORDER PLACED!**
 *⚠️ JLCPCB flagged: min trace width/clearance < 0.09mm in some areas*
