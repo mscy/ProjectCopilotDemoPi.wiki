@@ -6,7 +6,7 @@ The entire project — from first conversation to ERC-clean schematic and PCB la
 
 ### Day 1: Research & Architecture (April 9, 2026)
 
-**The conversation started with a simple idea:** build a demo board to showcase AI-assisted hardware design for Microsoft colleagues.
+**The conversation started with a simple idea:** build a demo board to showcase AI-assisted hardware design for colleagues.
 
 #### Chip Selection
 - AI compared ESP32-S3 vs C-series vs P4, explaining tradeoffs
