@@ -2,7 +2,7 @@
 
 ## The Question
 
-In early April 2026, a hardware engineer at Microsoft (Yan Cui) and his AI assistant (Chac 🐕) asked a simple question:
+In early April 2026, a hardware engineer, Yan and his AI assistant (Chac 🐕) asked a simple question:
 
 > **Can AI meaningfully participate in every stage of hardware product design?**
 
