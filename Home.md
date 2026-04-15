@@ -27,7 +27,9 @@ By Cysoft and Chac
 - ✅ GND via stitching on USB-C shield
 - ✅ Dual-side routing with layer transitions
 
-**Next:** Export Gerber → Upload to JLCPCB → ORDER!
+**✅ Gerber exported → Uploaded to JLCPCB → ORDER PLACED!**
+*Waiting for JLCPCB confirmation...*
+*U1 (BME690), U2 (ESP32-S3-PICO-1-N8R8), U7 (BMI270) sourced separately*
 
 **🎉 From concept to fabrication-ready in 5 days!**
 
