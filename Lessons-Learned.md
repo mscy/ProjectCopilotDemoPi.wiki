@@ -77,3 +77,18 @@ During PCB routing, the engineer noticed that MicroSD Pin 5 (CLK) and Pin 6 (VSS
 **Key lesson:** ERC catches pin-type conflicts, not logic errors. A clock signal shorted to ground is logically wrong but electrically "valid" to ERC. Always manually verify pin-by-pin connections for complex connectors (MicroSD, USB-C, FPC) against the datasheet.
 
 > *"ERC 不是万能的 — CLK 接到 GND 这种逻辑错误只有人能抓。"*
+
+---
+
+### The Backwards MicroSD Slot (April 15, 2026)
+
+After submitting Gerber files to JLCPCB, we realized the MicroSD card slot (J4) had its insertion opening facing the center of the board instead of the board edge. Cards would be physically impossible to insert.
+
+**Both the engineer AND the AI reviewed multiple 3D renders without catching this.** The lesson: 3D renders show component placement clearly, but it's easy to overlook mechanical usability — does the card actually have room to slide in from the edge?
+
+**Checklist addition:** For every connector, verify:
+1. ✅ Electrical connections correct (pin mapping)
+2. ✅ Footprint matches component
+3. ✅ **Physical insertion direction faces board edge**
+
+> *"For both of us" — Yan Cui, after realizing neither human nor AI caught the backwards card slot*
