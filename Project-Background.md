@@ -23,7 +23,7 @@ We wanted to demonstrate that AI can be a **thinking partner** in this process. 
 
 This project serves two audiences:
 
-1. **Microsoft colleagues** who demonstrate GitHub Copilot to enterprise customers — this is a tangible, visual demo of AI-assisted engineering beyond pure software
+1. **Github Seller** who demonstrate GitHub Copilot to the customers — this is a tangible, visual demo of AI-assisted engineering beyond pure software
 2. **Hardware engineers and makers** who want to see what's possible when you bring AI into your design workflow
 
 ## The Approach
