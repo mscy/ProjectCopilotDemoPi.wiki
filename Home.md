@@ -8,30 +8,30 @@ By Cysoft and Chac
 
 ## Daily Progress Log
 
-### April 16, 2026 — CopilotDemoPi Ordered + Chac 3.0 Bug Found & Fixed
+### April 16, 2026 — CopilotDemoPi Ordered! + Chac 3.0 Power Bug Found & Fixed
 
-- ✅ **CopilotDemoPi JLCPCB SMT 审核通过 → 正式下单生产！** 🎉
-- ✅ PCB + SMT 贴片同时下单
-- ✅ U1(BME690), U2(ESP32-S3-PICO-1), U7(BMI270) 外购中
+- ✅ **CopilotDemoPi JLCPCB SMT review passed → officially in production!** 🎉
+- ✅ PCB + SMT assembly ordered simultaneously
+- ✅ U1(BME690), U2(ESP32-S3-PICO-1-N8R8), U7(BMI270) sourced separately
 
-**Chac 3.0:**
-- ⚠️ 板子到手后 TPS63001 发烫！
-- 🔍 **AI 排查出根因：PM_VOut 网络被合并到 +3.3V**
-  - BQ24072 OUT (4.2-5V) 直接灌到 ESP32（最大 3.6V）
-  - TPS63001 VIN=VOUT 不稳压，和 BQ24072 输出打架 → 发烫
-- ✅ 原理图 + PCB 已修复，PM_VOut 独立网络确认
-- ✅ 准备重新打板
+**Chac 3.0 (sister project):**
+- ⚠️ Board arrived but TPS63001 overheating!
+- 🔍 **AI root cause analysis: PM_VOut net merged into +3.3V**
+  - BQ24072 OUT (4.2-5V) fed directly to ESP32 (max 3.6V)
+  - TPS63001 VIN=VOUT, not regulating, fighting with BQ24072 output → overheating
+- ✅ Schematic + PCB fixed, PM_VOut confirmed as independent net
+- ✅ Preparing to re-order corrected boards
 
-**Mountain VM 托管:**
-- ✅ Azure 跨 tenant 登录成功（Jessica 的 JessClaw 订阅）
-- ✅ 每小时 cron 监控：SSH 检查 + Azure VM 状态
-- ✅ Gateway 挂了自动重启，VM 关机可通过 Azure API 重启
-- ✅ Refresh token 90 天有效，自动续期
+**Mountain VM (managed by Chac):**
+- ✅ Azure cross-tenant login successful (Jessica's JessClaw subscription)
+- ✅ Hourly cron health check: SSH + Azure VM status
+- ✅ Auto-restart gateway if down, VM restart via Azure API if powered off
+- ✅ Refresh token valid for 90 days with auto-renewal
 
 **Next:**
-- 等 CopilotDemoPi 板子到货
-- Chac 3.0 重新打板
-- LCD 转接板设计（ST7789 8pin + 3.5" 24pin，M5Stack 主控）
+- Wait for CopilotDemoPi boards to arrive
+- Re-order Chac 3.0 with fixed power routing
+- Design LCD breakout board (ST7789 8pin + 3.5" 24pin, M5Stack controller)
 
 ---
 
