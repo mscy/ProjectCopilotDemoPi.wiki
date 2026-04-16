@@ -8,6 +8,34 @@ By Cysoft and Chac
 
 ## Daily Progress Log
 
+### April 16, 2026 — CopilotDemoPi Ordered + Chac 3.0 Bug Found & Fixed
+
+- ✅ **CopilotDemoPi JLCPCB SMT 审核通过 → 正式下单生产！** 🎉
+- ✅ PCB + SMT 贴片同时下单
+- ✅ U1(BME690), U2(ESP32-S3-PICO-1), U7(BMI270) 外购中
+
+**Chac 3.0:**
+- ⚠️ 板子到手后 TPS63001 发烫！
+- 🔍 **AI 排查出根因：PM_VOut 网络被合并到 +3.3V**
+  - BQ24072 OUT (4.2-5V) 直接灌到 ESP32（最大 3.6V）
+  - TPS63001 VIN=VOUT 不稳压，和 BQ24072 输出打架 → 发烫
+- ✅ 原理图 + PCB 已修复，PM_VOut 独立网络确认
+- ✅ 准备重新打板
+
+**Mountain VM 托管:**
+- ✅ Azure 跨 tenant 登录成功（Jessica 的 JessClaw 订阅）
+- ✅ 每小时 cron 监控：SSH 检查 + Azure VM 状态
+- ✅ Gateway 挂了自动重启，VM 关机可通过 Azure API 重启
+- ✅ Refresh token 90 天有效，自动续期
+
+**Next:**
+- 等 CopilotDemoPi 板子到货
+- Chac 3.0 重新打板
+- LCD 转接板设计（ST7789 8pin + 3.5" 24pin，M5Stack 主控）
+
+---
+
+
 ### April 15, 2026 — DRC PASSED! Ready for Fabrication! 🎉
 
 #### Top Side
