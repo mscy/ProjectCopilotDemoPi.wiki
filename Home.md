@@ -8,6 +8,23 @@ By Cysoft and Chac
 
 ## Daily Progress Log
 
+### April 20, 2026 — PCB Production Nearly Complete, SMT Ready
+
+- ✅ **PCB fabrication 95% done** — all major steps passed (MI → inner layer → lamination → drilling → copper → traces → plating → AOI → solder mask → silkscreen → HASL → AVI → testing)
+- ⏳ Remaining: edge routing (V-CUT) + final QC
+- ✅ **SMT materials ready** — all components received (Apr 18), stencil arrived (Apr 20)
+- ⏳ Waiting for PCB completion → SMT assembly begins
+- 📦 Estimated ship date: ~Apr 26
+
+**Also completed:**
+- Chac 3.0 PM_VOut bug confirmed fixed in both schematic and PCB (independent nets verified via script)
+- Mountain VM monitoring cron set up (hourly SSH + Azure VM health check with auto-restart)
+- M5NanoC6 + SK6812 LED strip demo working (ESP-IDF, 72 LEDs, rainbow effect)
+- LCD breakout board concept started (ST7789 8pin + 3.5" 24pin, M5Stack controller)
+
+---
+
+
 ### April 16, 2026 — CopilotDemoPi Ordered! + Chac 3.0 Power Bug Found & Fixed
 
 - ✅ **CopilotDemoPi JLCPCB SMT review passed → officially in production!** 🎉
