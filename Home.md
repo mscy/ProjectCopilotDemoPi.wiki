@@ -16,12 +16,6 @@ By Cysoft and Chac
 - ⏳ Waiting for PCB completion → SMT assembly begins
 - 📦 Estimated ship date: ~Apr 26
 
-**Also completed:**
-- Chac 3.0 PM_VOut bug confirmed fixed in both schematic and PCB (independent nets verified via script)
-- Mountain VM monitoring cron set up (hourly SSH + Azure VM health check with auto-restart)
-- M5NanoC6 + SK6812 LED strip demo working (ESP-IDF, 72 LEDs, rainbow effect)
-- LCD breakout board concept started (ST7789 8pin + 3.5" 24pin, M5Stack controller)
-
 ---
 
 
